@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro na Fila de Espera</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .form-control { width: 100%; padding: 8px; margin: 5px 0 15px 0; display: inline-block; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+        .errorlist { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Entre na Fila de Espera</h1>
+
+    <form method="post">
+        {% csrf_token %} {{ form.as_p }} <button type="submit">Entrar na Fila</button>
+    </form>
+</body>
+</html>
